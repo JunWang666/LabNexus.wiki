@@ -1,0 +1,306 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" version="27.0.9">
+  <diagram name="第 1 页" id="DYoIszaZmXPrj0zda4N8">
+    <mxGraphModel dx="1866" dy="1274" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-1" value="user.db" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="740" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-2" value="users&lt;br&gt;用于存储用户信息" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-1">
+          <mxGeometry x="20" y="110" width="140" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-3" value="id - 整数，主键，自增。用户的唯一标识符。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-2">
+          <mxGeometry y="30" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-4" value="id_number -&amp;nbsp;文本，唯一，非空。用户的学工号&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;，用于登录。&lt;/span&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-2">
+          <mxGeometry y="70" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-5" value="username -&amp;nbsp;文本，非空。用户的显示名称。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-2">
+          <mxGeometry y="130" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-6" value="password - 文本，非空。用户的密码。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-2">
+          <mxGeometry y="170" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-7" value="&lt;div&gt;created_at -&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;日期时间，默认为当前时间戳。账户创建时间。&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-2">
+          <mxGeometry y="210" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-8" value="status - 文本。特定文本。描述用户账户的状态。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-2">
+          <mxGeometry y="270" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-10" value="groups&lt;br&gt;用于定义用户组" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-1">
+          <mxGeometry x="530" y="160" width="140" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-11" value="id: 整数，主键，自增。组的唯一标识符。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-10">
+          <mxGeometry y="30" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-12" value="name: 文本，唯一，非空。组的名称。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-10">
+          <mxGeometry y="80" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-13" value="&lt;div&gt;description: 文本。对组的描述。&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-10">
+          <mxGeometry y="130" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-15" value="created_at: 日期时间，默认为当前时间戳。组的创建时间。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-10">
+          <mxGeometry y="170" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-14" value="&lt;div&gt;status: 文本，非空，默认为 &#39;AllRight&#39;。组的状态。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-10">
+          <mxGeometry y="220" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-16" value="user_groups&amp;nbsp;&lt;br&gt;建立用户和组之间的多对多关系（图）" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=60;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-1">
+          <mxGeometry x="290" y="40" width="140" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-17" value="user_id: 整数，非空。外键，关联到 users 表的 id。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-16">
+          <mxGeometry y="60" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-18" value="group_id: 整数，非空。外键，关联到 groups 表的 id。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-16">
+          <mxGeometry y="110" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-19" value="&lt;div&gt;status: 文本，非空，默认为 &#39;AllRight&#39;。描述该用户与组关联的状态。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-16">
+          <mxGeometry y="160" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-21" value="&lt;div&gt;PRIMARY KEY(user_id, group_id): 复合主键，确保一个用户在一个组里只出现一次。&lt;/div&gt;" style="text;strokeColor=default;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-16">
+          <mxGeometry y="220" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="sWFJt_RnnxQgF4b_wULj-1" source="sWFJt_RnnxQgF4b_wULj-17" target="sWFJt_RnnxQgF4b_wULj-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="sWFJt_RnnxQgF4b_wULj-1" source="sWFJt_RnnxQgF4b_wULj-18" target="sWFJt_RnnxQgF4b_wULj-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-25" value="mail.db" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="20" width="330" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-26" value="mail&lt;div&gt;用于存储邮件信息&lt;/div&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-25">
+          <mxGeometry x="90" y="60" width="140" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-27" value="id: 整数, 主键, 自增。邮件的唯一标识符。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="30" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-28" value="sender_id: 整数, 非空。发送者用户 ID." style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-29" value="receiver_id: 整数, 非空。接收者用户 ID,." style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="110" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-30" value="subject: 文本, 非空。邮件主题。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="150" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-31" value="content: 文本, 非空。邮件正文。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="190" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-32" value="send_date: 日期时间, 非空, 默认当前时间戳。发送时间。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="240" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-47" value="status: 整数, 非空, 默认 0。邮件状态 (0 为未读, 1 为已读等)。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="290" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-48" value="extra_data: 文本, 非空, 默认 {}。附加数据，JSON 格式。处于扩展性保留的字段。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-26">
+          <mxGeometry y="350" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-28" target="sWFJt_RnnxQgF4b_wULj-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="170" />
+              <mxPoint x="1010" y="250" />
+              <mxPoint x="980" y="250" />
+              <mxPoint x="980" y="460" />
+              <mxPoint x="270" y="460" />
+              <mxPoint x="270" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-29" target="sWFJt_RnnxQgF4b_wULj-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="210" />
+              <mxPoint x="1020" y="290" />
+              <mxPoint x="1010" y="290" />
+              <mxPoint x="1010" y="470" />
+              <mxPoint x="250" y="470" />
+              <mxPoint x="250" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-53" value="booking.db" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="130" y="640" width="710" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-54" value="booking_info&lt;br&gt;预订的基本信息" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-53">
+          <mxGeometry x="60" y="40" width="140" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-55" value="id: 整数，主键，自增。预订记录的唯一标识符。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-54">
+          <mxGeometry y="30" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-56" value="user_id: 整数，非空。发起预订的用户 ID" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-54">
+          <mxGeometry y="90" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-57" value="create_date: 日期时间，非空。预订记录创建时间。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-54">
+          <mxGeometry y="140" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-61" value="&lt;div&gt;booking_time&lt;/div&gt;&lt;div&gt;存储预订的时间信息&lt;/div&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-53">
+          <mxGeometry x="290" y="60" width="140" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-62" value="booking_id: 整数，主键。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-61">
+          <mxGeometry y="30" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-63" value="request_start_time: 日期时间，非空。用户申请的开始时间。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-61">
+          <mxGeometry y="80" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-64" value="&lt;div&gt;request_end_time: 日期时间，非空。用户申请的结束时间。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-61">
+          <mxGeometry y="130" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-65" value="actual_start_time: 日期时间，可空。实际开始使用时间。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-61">
+          <mxGeometry y="180" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-66" value="&lt;div&gt;actual_end_time: 日期时间，可空。实际结束使用时间。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-61">
+          <mxGeometry y="230" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-67" value="&lt;div&gt;booking_equipment&lt;/div&gt;&lt;div&gt;该存储预订的设备信息&lt;/div&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=40;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-53">
+          <mxGeometry x="60" y="260" width="140" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-68" value="booking_id: 整数，主键。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-67">
+          <mxGeometry y="40" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-69" value="equipment_class_id: 整数，非空。设备分类 ID" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-67">
+          <mxGeometry y="90" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-70" value="&lt;div&gt;equipment_id: 整数，非空。具体设备 ID&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-67">
+          <mxGeometry y="140" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-74" value="booking_approval&lt;br&gt;存储预订的审批状态" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-53">
+          <mxGeometry x="510" y="200" width="140" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-75" value="booking_id: 整数，主键" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-74">
+          <mxGeometry y="30" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-76" value="approval_status: 文本，非空。审批状态" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-74">
+          <mxGeometry y="80" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-77" value="&lt;div&gt;approval_time: 日期时间，可空。审批完成时间。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-74">
+          <mxGeometry y="130" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-78" value="&lt;div&gt;approver_id: 整数，可空。审批人用户 ID&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-74">
+          <mxGeometry y="180" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="sWFJt_RnnxQgF4b_wULj-53" source="sWFJt_RnnxQgF4b_wULj-75" target="sWFJt_RnnxQgF4b_wULj-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="255" />
+              <mxPoint x="480" y="390" />
+              <mxPoint x="240" y="390" />
+              <mxPoint x="240" y="100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="sWFJt_RnnxQgF4b_wULj-53" source="sWFJt_RnnxQgF4b_wULj-62" target="sWFJt_RnnxQgF4b_wULj-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="sWFJt_RnnxQgF4b_wULj-53" source="sWFJt_RnnxQgF4b_wULj-68" target="sWFJt_RnnxQgF4b_wULj-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-54" target="sWFJt_RnnxQgF4b_wULj-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="775" />
+              <mxPoint x="170" y="470" />
+              <mxPoint x="240" y="470" />
+              <mxPoint x="240" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-78" target="sWFJt_RnnxQgF4b_wULj-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="1045" />
+              <mxPoint x="820" y="50" />
+              <mxPoint x="240" y="50" />
+              <mxPoint x="240" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-89" value="equipment.db" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="911" y="560" width="509" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-90" value="&lt;div&gt;equipment_class&lt;/div&gt;&lt;div&gt;存储设备类别信息&lt;/div&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-89">
+          <mxGeometry x="69" y="50" width="140" height="360" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-91" value="id: 整数, 主键, 自增。类别的唯一标识符。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="30" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-92" value="name: 文本, 非空。类别名称。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-93" value="description: 文本。类别描述。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="110" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-94" value="created_at: 日期时间, 默认当前时间戳。创建时间。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="150" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-95" value="&lt;div&gt;total_amount: 整数, 非空, 默认 0。总数量。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="200" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-96" value="&lt;div&gt;usable_amount: 整数, 非空, 默认 0。可用数量。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="250" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-97" value="&lt;div&gt;alarm_amount: 整数, 非空, 默认 0。报警数量阈值。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-90">
+          <mxGeometry y="300" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-99" value="&lt;div&gt;equipment_instance&lt;/div&gt;&lt;div&gt;存储设备实例信息&lt;/div&gt;" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-89">
+          <mxGeometry x="309" y="140" width="140" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-100" value="id: 整数, 主键, 自增。实例的唯一标识符。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-99">
+          <mxGeometry y="30" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-101" value="name: 文本, 非空。实例名称。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-99">
+          <mxGeometry y="70" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-102" value="class_id: 整数, 非空。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-99">
+          <mxGeometry y="110" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-103" value="status: 文本, 非空, 默认 &#39;useable&#39;。实例状态。" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-99">
+          <mxGeometry y="150" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-104" value="&lt;div&gt;rentId: 整数。租用该设备的预订 ID。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-99">
+          <mxGeometry y="200" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-105" value="&lt;div&gt;created_at: 日期时间, 默认当前时间戳。实例创建时间。&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="sWFJt_RnnxQgF4b_wULj-99">
+          <mxGeometry y="250" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="sWFJt_RnnxQgF4b_wULj-89" source="sWFJt_RnnxQgF4b_wULj-102" target="sWFJt_RnnxQgF4b_wULj-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-110" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-104" target="sWFJt_RnnxQgF4b_wULj-55">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="925" />
+              <mxPoint x="1190" y="1000" />
+              <mxPoint x="860" y="1000" />
+              <mxPoint x="860" y="600" />
+              <mxPoint x="360" y="600" />
+              <mxPoint x="360" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-112" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-69" target="sWFJt_RnnxQgF4b_wULj-91">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="1015" />
+              <mxPoint x="360" y="1100" />
+              <mxPoint x="880" y="1100" />
+              <mxPoint x="880" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sWFJt_RnnxQgF4b_wULj-113" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=3;" edge="1" parent="1" source="sWFJt_RnnxQgF4b_wULj-70" target="sWFJt_RnnxQgF4b_wULj-100">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="1070" />
+              <mxPoint x="350" y="1140" />
+              <mxPoint x="1380" y="1140" />
+              <mxPoint x="1380" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
